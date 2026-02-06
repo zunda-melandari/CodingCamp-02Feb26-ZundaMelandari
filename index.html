@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo List Zunda Melandari</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Todo List</h1>
+
+    <!-- Add Todo -->
+    <div class="input-group">
+      <input type="text" id="todoInput" placeholder="Add a todo..." />
+      <input type="date" id="dateInput" />
+      <button id="addBtn">+</button>
+    </div>
+
+    <!-- Filter -->
+    <div class="input-group">
+      <input type="text" id="searchText" placeholder="Search task..." />
+      <input type="date" id="searchDate" />
+      <select id="statusFilter">
+        <option value="all">All</option>
+        <option value="Pending">Pending</option>
+        <option value="Done">Done</option>
+      </select>
+      <button id="filterBtn">FILTER</button>
+    </div>
+    
+    <!--Delete-->
+    <div class="action-group">
+      <button class="delete-btn">DELETE ALL</button>
+    </div>
+
+    <!-- Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>TASK</th>
+          <th>DUE DATE</th>
+          <th>STATUS</th>
+          <th>ACTIONS</th>
+        </tr>
+      </thead>
+      <tbody id="todoList">
+        <tr>
+          <td colspan="4" class="empty">No task found</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
